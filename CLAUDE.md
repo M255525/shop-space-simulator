@@ -20,7 +20,8 @@ github.io 所有工具共用同一個 localStorage，前綴不可和其他工具
 `state`、`plans`（最多 6）、`warnSeen`、`fsize`、`fold`、`marquee`。備份 JSON `app:'shop-space-simulator'`。
 
 ## 標準五件套
-跑馬燈（每秒 90px、最短 10 秒）、⚙ 設定、首訪警語、`manual.html`、PWA＋訪客計數（`m255525.shopspacesimulator`）。改版要把 `service-worker.js` 的 `CACHE_NAME` 尾數 +1。
+跑馬燈（每秒 90px、最短 10 秒）、⚙ 設定、首訪警語、`manual.html`、PWA＋訪客計數（`m255525.shopspacesimulator`）。
+另有必備的**意見回饋**：`feedback.js` 右下角浮動按鈕（`data-tool="shop-space-simulator" data-compact="m"`），頁尾與 ⚙ 設定也有入口；正本在 `小工具/feedback-box/feedback.js`，不要在這裡改。改版要把 `service-worker.js` 的 `CACHE_NAME` 尾數 +1。
 
 ## 測試
 `node tools/test_engine.mjs`；`python3 tools/e2e.py [截圖資料夾]`（Playwright＋軟體 WebGL）。

@@ -60,7 +60,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:var
 .side{background:var(--bg);display:flex;flex-direction:column;min-height:0;border-left:1.5px solid var(--line)}
 .sum{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);color:#fff}.sum div{padding:.45rem .3rem .4rem .6rem;min-width:0}.sum small{display:block;font-size:.74rem;color:#B9D2C8}.sum b{font-size:1.22rem;font-weight:900;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}.sum u{text-decoration:none;font-size:.76rem;font-weight:700;margin-left:.1rem}.sum .r{color:#FFB4A0}.sum .y{color:#FFD877}
 .tabs{display:flex;background:#fff;border-bottom:1.5px solid var(--line)}.tabs button{flex:1;border:0;background:none;min-height:2.8rem;font-weight:700;color:var(--sub);border-bottom:3px solid transparent;padding:0 .2rem}.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--hot)}.tabs i{font-style:normal;background:var(--bad);color:#fff;border-radius:1rem;font-size:.76rem;padding:0 .4rem;margin-left:.2rem}.tabs i.w{background:var(--sun);color:var(--ink)}
-.pane{overflow:auto;padding:.8rem .9rem 1.6rem;flex:1}.pane h3{font-size:1rem;font-weight:900;margin:1rem 0 .35rem}.pane h3:first-child{margin-top:0}.pane p{margin:.35rem 0}.s{font-size:.86rem;color:var(--sub)}
+.pane{overflow:auto;padding:.8rem .9rem 5.5rem;flex:1}.pane h3{font-size:1rem;font-weight:900;margin:1rem 0 .35rem}.pane h3:first-child{margin-top:0}.pane p{margin:.35rem 0}.s{font-size:.86rem;color:var(--sub)}
 .f{display:block;font-weight:700;font-size:.92rem;margin-top:.6rem}.f small{font-weight:500;color:var(--sub);font-size:.8rem}.f input:not([type=range]),.f select{display:block;width:100%;min-height:2.6rem;border:1.5px solid var(--line);border-radius:.4rem;padding:.2rem .55rem;background:#fff;margin-top:.15rem}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:0 .7rem}.two>*{min-width:0}
 .ck{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 .6rem;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:.6rem .2rem}.ck:hover,.ck[aria-pressed=true]{background:#fff}.ck em{font-style:normal;font-size:.8rem;font-weight:900;border-radius:.25rem;padding:.1rem .4rem;align-self:start;margin-top:.1rem;min-width:2.9rem;text-align:center}.ck b{display:flex;justify-content:space-between;gap:.5rem}.ck span{font-size:.88rem;color:var(--sub);font-weight:500}
@@ -71,7 +71,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:var
 #report{display:none}
 @media (max-width:1080px){.work{grid-template-columns:9.6rem minmax(0,1fr) 19rem}.pal svg{width:2.2rem}}
 @media (max-width:820px){.bar{padding:.5rem .7rem}.bar h1{flex-basis:100%;font-size:1.25rem}.bar .ibtn{flex:1;justify-content:center;padding:0 .3rem;font-size:.86rem}
-  .work{display:flex;flex-direction:column;height:auto;min-height:0}.stage{order:1;height:min(62dvh,34rem);min-height:22rem}.pal{order:2;display:flex;gap:.35rem;overflow-x:auto;padding:.5rem .7rem;border-bottom:1.5px solid var(--line)}.pal h2{display:none}.pal .g{display:contents}.pal button{flex:0 0 4.5rem}.side{order:3;border-left:0}.pane{overflow:visible;padding-bottom:1.4rem}
+  .work{display:flex;flex-direction:column;height:auto;min-height:0}.stage{order:1;height:min(62dvh,34rem);min-height:22rem}.pal{order:2;display:flex;gap:.35rem;overflow-x:auto;padding:.5rem .7rem;border-bottom:1.5px solid var(--line)}.pal h2{display:none}.pal .g{display:contents}.pal button{flex:0 0 4.5rem}.side{order:3;border-left:0}.pane{overflow:visible;padding-bottom:1.4rem}.tabs{padding-right:4.4rem}.foot{padding-bottom:5rem}
   .ov.tl{right:3.6rem}.seg button,.sb{padding:0 .55rem;font-size:.85rem}.tool{font-size:.85rem;gap:.3rem}.hint{font-size:.8rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}#marqueeTrack{animation-duration:90s!important}}
 @media print{@page{size:A4;margin:12mm}html{font-size:11px}body{background:#fff;padding:0}body>*:not(#report):not(#pdfWatermark){display:none!important}
@@ -99,6 +99,6 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:var
 <script src="scene.js"></script>
 <script src="watermark.js"></script>
 <script src="app.js"></script>
-<script src="feedback.js" data-tool="shop-space-simulator" data-float="0" defer></script>
+<script src="feedback.js" data-tool="shop-space-simulator" data-compact="m" defer></script>
 </body>
 </html>
