@@ -1,0 +1,16 @@
+{
+  "name": "開店空間模擬器",
+  "short_name": "開店空間",
+  "description": "用 3D 排桌椅、櫃檯和貨架，檢查走道寬度與動線，再模擬尖峰時段的來客",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F1F3EF",
+  "theme_color": "#1C574A",
+  "lang": "zh-TW",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
