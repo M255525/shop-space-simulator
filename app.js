@@ -1,7 +1,7 @@
 /* 開店空間模擬器：介面與流程 */
 (function(){
 'use strict';
-var E = SSS, APP = 'shop-space-simulator', PRE_ = 'sss.', COUNTER = 'https://visitor-badge.laobi.icu/badge?page_id=m255525.shopspacesimulator', C = E.CAT;
+var E = SSS, APP = 'shop-space-simulator', PRE_ = 'shopspace.', COUNTER = 'https://visitor-badge.laobi.icu/badge?page_id=m255525.shopspacesimulator', C = E.CAT;
 var $ = function(i){ return document.getElementById(i); };
 function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 function lsGet(k){ try{ return localStorage.getItem(PRE_+k); }catch(e){ return null; } }
@@ -11,6 +11,8 @@ function lsJson(k, d){ try{ var v = JSON.parse(lsGet(k)); return v == null ? d :
 var nf = function(n){ return Math.round(n).toLocaleString('en-US'); }, cp = function(o){ return JSON.parse(JSON.stringify(o)); };
 var ios = /iPad|iPhone|iPod/.test(navigator.userAgent), standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
 
+/* v1 誤用了開店選址評估的前綴 sss.：只搬走確定是本工具的資料，其他鍵不碰 */
+(function(){ try{ var t = localStorage.getItem('sss.state'), o = t && JSON.parse(t); if(!o || !Array.isArray(o.items) || !o.W || !o.D || !o.sim) return; if(!lsGet('state')){ lsSet('state', t); var p = localStorage.getItem('sss.plans'); if(p) lsSet('plans', p); } localStorage.removeItem('sss.state'); localStorage.removeItem('sss.plans'); }catch(e){} })();
 /* 狀態 */
 var S = E.clean(lsJson('state', null)) || E.preset('cafe'), A = null, Q = null, LOG = [], uid = Date.now();
 var plans = (lsJson('plans', []) || []).map(E.clean).filter(Boolean).slice(0, 6), V = {tab:'shop', sel:null, flow:false, heat:false, ck:null, t:0, on:false, sp:1}, undo = [], redo = [];

@@ -14,7 +14,9 @@
 - 門檻在 `LIM` 與 `analyze()`，是自訂經驗值，畫面與手冊都要寫明「不是法規」。
 - 模擬沒有算擁擠延誤、出餐速度、外帶，文案不可宣稱有。
 
-## localStorage（前綴 `sss.`）
+## localStorage（前綴 `shopspace.`）
+github.io 所有工具共用同一個 localStorage，前綴不可和其他工具重複（`sss.` 是 shop-site-selector 的；v1 誤用過，`app.js` 開頭有搬移程式）。
+
 `state`、`plans`（最多 6）、`warnSeen`、`fsize`、`fold`、`marquee`。備份 JSON `app:'shop-space-simulator'`。
 
 ## 標準五件套
